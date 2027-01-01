@@ -4,7 +4,6 @@
 [![Arduino](https://img.shields.io/badge/Arduino-IDE-green.svg)](https://arduino.cc)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.0+-red.svg)](https://opencv.org)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0+-orange.svg)](https://tensorflow.org)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An intelligent plant care system that uses computer vision to identify different plants and automatically provides appropriate watering based on their needs. The system distinguishes between water-loving plants (like Money Plants) and drought-resistant plants (like Cacti) to deliver optimal care.
 
@@ -261,7 +260,7 @@ Arduino response: Pump OFF - watering complete: money_plant
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+MIT + No Capture License (MITNC-1.1) -- see [`LICENSE`](LICENSE). Source-available, not an OSI open-source licence.
 
 ## 🙏 Acknowledgments
 
